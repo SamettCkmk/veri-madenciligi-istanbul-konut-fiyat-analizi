@@ -8,3 +8,4 @@ jupyter
 nbconvert
 ipykernel
 pytest
+python-pptx
